@@ -10,7 +10,7 @@
 		</data>
 		<key>Resources/Assets.car</key>
 		<data>
-		Y+gafrlANyEim65I44ZlkK87abQ=
+		ZKiix7EvlD+2MJplFreSmdeYd1w=
 		</data>
 		<key>Resources/InfoPlist.loctable</key>
 		<data>
@@ -34,11 +34,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			Y+gafrlANyEim65I44ZlkK87abQ=
+			ZKiix7EvlD+2MJplFreSmdeYd1w=
 			</data>
 			<key>hash2</key>
 			<data>
-			5hDq02gKiEUac0x/aJBHinNkPnhzZ2+S62ucNJMI2mE=
+			BJ5ryXdgTQ1GAhxmut8JqI5ebzlqJWP19zkF1LKYybc=
 			</data>
 		</dict>
 		<key>Resources/InfoPlist.loctable</key>
@@ -56,10 +56,10 @@
 		<dict>
 			<key>cdhash</key>
 			<data>
-			oYZwuAEzAUwPpOf+nm7y4A8oyt8=
+			mUQ0uiB+gSj/bRZm9J9pVJXg3gs=
 			</data>
 			<key>requirement</key>
-			<string>cdhash H"a18670b80133014c0fa4e7fe9e6ef2e00f28cadf"</string>
+			<string>cdhash H"994434ba207e8128ff6d1666f49f695495e0de0b"</string>
 		</dict>
 	</dict>
 	<key>rules</key>
