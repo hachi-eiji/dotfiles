@@ -7,6 +7,7 @@ railways.cache
 tags
 .envrc
 .mise.local.toml
+.claude/settings.local.json
 .memo.local.*
 .env
 *.orig
