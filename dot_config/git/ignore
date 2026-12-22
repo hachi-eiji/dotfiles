@@ -9,8 +9,11 @@ tags
 .mise.local.toml
 .claude/settings.local.json
 .memo.local.*
+.cos.local.*
 .env
 *.orig
 vendor/bundle
 node_modules
 Gemfile.local*
+
+**/.claude/.cc-writes/
