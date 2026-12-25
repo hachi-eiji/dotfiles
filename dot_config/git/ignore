@@ -15,6 +15,5 @@ tags
 vendor/bundle
 node_modules
 Gemfile.local*
-.agents/AGENTS.md
 
 **/.claude/.cc-writes/
