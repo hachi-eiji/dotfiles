@@ -1,23 +1,8 @@
 {
   "copyOnSelect": false,
   "notifications": true,
+  "enableTerminalSandbox": true,
   "permissions": {
-    "allow": [
-      "command(git status)",
-      "command(git diff)",
-      "command(git log)",
-       "command(git status)",
-       "command(git diff)",
-       "command(git log)",
-       "command(git show)",
-       "command(git push)",
-       "command(gh)",
-       "command(ls)",
-       "command(bundle exec rspec)",
-       "command(bin/rspec)",
-       "command(bundle exec rubocop)",
-       "command(bin/rubocop)"
-    ],
     "deny": [
       "command(terraform apply)",
       "command(terraform destroy)",
@@ -26,13 +11,14 @@
       "command(rm -rf)",
       "command(sudo)",
       "read_file(.env)",
-      "read_file(<CHANGE_USER_HOME>/.aws)",
-      "read_file(<CHANGE_USER_HOME>/.ssh)"
+      "read_file($HOME/.aws)",
+      "read_file($HOME/.ssh)"
     ],
     "ask": [
       "command(git push)",
       "command(gh pr merge *)"
     ]
   },
+  "toolPermission": "proceed-in-sandbox",
   "showFeedbackSurvey": false
 }
