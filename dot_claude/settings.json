@@ -1,0 +1,77 @@
+{
+  "attribution": {
+    "commit": "",
+    "pr": ""
+  },
+  "permissions": {
+    "deny": [
+      "Read(~/.ssh/**)",
+      "Read(~/.aws/**)",
+      "Read(~/.config/gh/**)",
+      "Read(~/.docker/config.json)",
+      "Read(~/.bundle/config)",
+      "Read(~/.claude.json)",
+      "Read(~/Library/Preferences/.wrangler/**)"
+    ],
+    "ask": [
+      "Bash(bash scripts/deploy-gas.sh*)",
+      "Bash(gh pr merge *)"
+    ]
+  },
+  "model": "opus",
+  "sandbox": {
+    "enabled": true,
+    "failIfUnavailable": true,
+    "autoAllowBashIfSandboxed": false,
+    "allowUnsandboxedCommands": false,
+    "network": {
+      "allowedDomains": [
+        "github.com",
+        "api.github.com",
+        "codeload.github.com",
+        "*.githubusercontent.com",
+        "rubygems.org",
+        "*.rubygems.org"
+      ],
+      "strictAllowlist": true,
+      "allowLocalBinding": true
+    },
+    "credentials": {
+      "files": [
+        {
+          "path": "~/.aws/credentials",
+          "mode": "deny"
+        },
+        {
+          "path": "~/.config/gh/hosts.yml",
+          "mode": "deny"
+        },
+        {
+          "path": "~/.docker/config.json",
+          "mode": "deny"
+        },
+        {
+          "path": "~/.bundle/config",
+          "mode": "deny"
+        },
+        {
+          "path": "~/Library/Preferences/.wrangler/config/default.toml",
+          "mode": "deny"
+        }
+      ],
+      "envVars": [
+        {
+          "name": "SENTRY_DSN",
+          "mode": "deny"
+        }
+      ]
+    },
+    "excludedCommands": [
+      "git push *",
+      "gh *",
+      "bash scripts/deploy-gas.sh *"
+    ]
+  },
+  "theme": "auto",
+  "agentPushNotifEnabled": true
+}
